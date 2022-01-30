@@ -30,3 +30,11 @@ Zeit Dataset Corpus erstellen: 1m 12.9s
 * Logistische Regression: Training = 2.1s, score = 0.8578
 * Naive Bayes: Training = 1.1s, score = 0.8458
 * Random Forest: Training = 15.6s, score = 0.8406
+
+### Dataset: https://www.kaggle.com/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
+### Name: IMDB Dataset.csv
+Zeit Dataset Corpus erstellen: 2m 24.8s
+* Decision Tree Classifier: Training = 23.4s, score = 0.7176
+* Logistische Regression: Training = 4.7s, score = 0.8704
+* Naive Bayes: Training = 2.5s, score = 0.8337
+* Random Forest: Training = 36.7s, score = 0.8407
