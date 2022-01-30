@@ -17,6 +17,13 @@
 ### Dataset: https://www.kaggle.com/volodymyrgavrysh/imdb-sentiment-10k-reviews-binary-classification
 ### Name: imdb_10K_sentimnets_reviews.csv
 * Decision Tree Classifier: Training = 3.5s, score = 0.695
-* Logistische Regression: Training = 0.9s, score = 0.93825
+* Logistische Regression: Training = 0.9s, score = 0.835
 * Naive Bayes: Training = 0.4s, score = 0.8215
 * Random Forest: Training = 5.1s, score = 0.8125
+
+### Dataset: https://www.kaggle.com/mwallerphunware/imbd-movie-reviews-for-binary-sentiment-analysis
+### Name: MovieReviewTrainingDatabase.csv
+* Decision Tree Classifier: Training = 8.7s, score = 0.7054
+* Logistische Regression: Training = 2.1s, score = 0.8578
+* Naive Bayes: Training = 1.1s, score = 0.8458
+* Random Forest: Training = 15.6s, score = 0.8406
