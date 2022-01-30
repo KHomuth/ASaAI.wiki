@@ -9,6 +9,7 @@
 ## Aktuelle Werte
 ### Dataset: 50000 Datensätze von https://www.kaggle.com/cipherlab/amazonyelptwittersentiment
 ### Name: amazon_yelp_twitter.csv
+Zeit Dataset Corpus erstellen: 16.2s
 * Decision Tree Classifier: Training = 2m 48.7s, score = 0.686
 * Logistische Regression: Training = 3.4s, score = 0.7282
 * Naive Bayes: Training = 2.3s, score = 0.7264
@@ -16,6 +17,7 @@
 
 ### Dataset: https://www.kaggle.com/volodymyrgavrysh/imdb-sentiment-10k-reviews-binary-classification
 ### Name: imdb_10K_sentimnets_reviews.csv
+Zeit Dataset Corpus erstellen: 29.8s
 * Decision Tree Classifier: Training = 3.5s, score = 0.695
 * Logistische Regression: Training = 0.9s, score = 0.835
 * Naive Bayes: Training = 0.4s, score = 0.8215
@@ -23,6 +25,7 @@
 
 ### Dataset: https://www.kaggle.com/mwallerphunware/imbd-movie-reviews-for-binary-sentiment-analysis
 ### Name: MovieReviewTrainingDatabase.csv
+Zeit Dataset Corpus erstellen: 1m 12.9s
 * Decision Tree Classifier: Training = 8.7s, score = 0.7054
 * Logistische Regression: Training = 2.1s, score = 0.8578
 * Naive Bayes: Training = 1.1s, score = 0.8458
