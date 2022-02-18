@@ -7,6 +7,14 @@
 * Random Forrest
 
 ## Aktuelle Werte
+### Dataset: 1000 Datensätze von https://archive.ics.uci.edu/ml/datasets/Sentiment+Labelled+Sentences
+### Name: yelp_labelled.txt
+Zeit Dataset Corpus erstellen: 0.4s
+* Decision Tree Classifier: Training = 0.2s, accuracy_score = 0.74
+* Logistische Regression: Training = 0.9s, accuracy_score = 0.774
+* Naive Bayes: Training = 0.9s, accuracy_score = 0.775
+* Random Forest: Training = 0.5s, accuracy_score = 0.76
+
 ### Dataset: 50000 Datensätze von https://www.kaggle.com/cipherlab/amazonyelptwittersentiment
 ### Name: amazon_yelp_twitter.csv
 Zeit Dataset Corpus erstellen: 16.2s
